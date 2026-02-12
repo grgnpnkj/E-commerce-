@@ -1,0 +1,83 @@
+
+/* Main content area */
+main {
+  flex: 1; /* fill remaining space above footer */
+  display: flex;
+  justify-content: flex-start; /* align left */
+  align-items: flex-start;     /* align to top */
+  padding: 20px 40px;          /* top/bottom and horizontal spacing from page edges */
+}
+
+/* Ultra-Compact Product Form */
+.product-popup {
+  max-width: 450px;
+  width: 100%; /* fill available space within left side */
+  padding: 12px 15px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  border: 1px solid rgba(255,255,255,0.18);
+  margin: 0; /* no auto centering */
+}
+
+/* Title */
+.product-popup .popup-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  text-align: left; /* left-aligned title */
+  font-weight: bold;
+}
+
+/* Form groups */
+.product-form .form-group {
+  margin-bottom: 8px;
+}
+
+/* Labels */
+.product-form label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+  display: block;
+  text-align: left;
+}
+
+/* Inputs, textarea, select */
+.product-form input,
+.product-form textarea,
+.product-form select {
+  width: 100%;
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 0.75rem;
+  background: rgba(255,255,255,0.85);
+  transition: all 0.3s ease;
+}
+
+.product-form input:focus,
+.product-form textarea:focus,
+.product-form select:focus {
+  border-color: darkorange;
+  box-shadow: 0 0 4px rgba(255,165,0,0.35);
+}
+
+/* Submit Button */
+.product-form button[type="submit"] {
+  background: linear-gradient(135deg, darkorange, #ff5722);
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.product-form button[type="submit"]:hover {
+  background: linear-gradient(135deg, #ff5722, #e64a19);
+  box-shadow: 0 2px 8px rgba(255,87,34,0.35);
+  transform: translateY(-1px);
+}
